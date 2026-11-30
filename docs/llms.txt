@@ -23,3 +23,8 @@
 - MileDeck (2026 IRS Split-Rate Offline Auto Mileage Log): https://a3152557994-ship-it.github.io/miledeck/
 - FlatShift (Nurse & Shift Worker Overtime Paycheck Calendar): https://a3152557994-ship-it.github.io/flatshift/
 - OPC Micro-Tools Hub (16 Browser-Local AI & Productivity Utilities): https://a3152557994-ship-it.github.io/opc-tools/
+
+## Competitor Comparisons (No-Subscription Alternatives)
+- MileDeck vs MileIQ (MileIQ Alternative (No Subscription, Offline): MileDeck vs MileIQ (2026)): https://a3152557994-ship-it.github.io/miledeck/vs-mileiq.html
+- MileDeck vs Everlance (Everlance Alternative (One-Time Buyout): MileDeck vs Everlance (2026)): https://a3152557994-ship-it.github.io/miledeck/vs-everlance.html
+- MileDeck vs Driversnote (Driversnote Alternative (No Monthly Fee): MileDeck vs Driversnote (2026)): https://a3152557994-ship-it.github.io/miledeck/vs-driversnote.html
